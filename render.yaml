@@ -1,0 +1,14 @@
+# render.yaml
+services:
+  - type: worker
+    name: ichimoku-bot
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: TELEGRAM_TOKEN
+        value: 7897536624:AAHHofbqCGckXmOCjnlt8oQ0EKS5hiGfIpE
+      - key: TELEGRAM_CHAT_ID
+        value: "1551875559"
+      - key: CHECK_INTERVAL_MS
+        value: "900000"

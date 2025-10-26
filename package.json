@@ -1,0 +1,23 @@
+{
+  "name": "ichimoku-bot",
+  "version": "1.0.0",
+  "description": "Bot Ichimoku 15M para Render",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "axios-retry": "^4.0.0",
+    "csv-parser": "^3.0.0",
+    "moment": "^2.29.4",
+    "node-telegram-bot-api": "^0.64.0",
+    "technicalindicators": "^3.1.0"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
